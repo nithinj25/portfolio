@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { GeistSans } from "geist/font/sans";
 import { geistMono, instrumentSerif } from "./fonts";
 import "./globals.css";
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         {children}
         <CommandMenuLoader posts={posts} projects={projects.map(({ slug, title, tagline }) => ({ slug, title, tagline }))} />
+        <Script src="https://cloud.umami.is/script.js" data-website-id="4290acc0-e807-490f-867c-ce0c92ea565d" />
       </body>
     </html>
   );
